@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/kit-graph/_next/static/chunks/0_fpiays-p9np.js"
+3:"/kit-graph/_next/static/chunks/0-r1ijr4yc05f.js"
+4:"AppStateProvider"
+5:I[74884,["$2","$3"],"$4"]
+6:I[42724,["$2","$3"],"Nav"]
+7:I[39756,["$2","$3"],"default"]
+8:I[37457,["$2","$3"],"default"]
+9:I[22016,["$2","$3"],""]
+a:I[45923,["$2","$3"],"EvidenceDrawer"]
+b:I[93610,["$2","$3"],"Toast"]
+12:I[97367,["$2","$3"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:I[27201,["$2","$3"],"IconMark"]
+:HL["/kit-graph/_next/static/chunks/2d917kmxy2hxi.css","style"]
+d:X
+10:X
+10:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"py-32 text-center","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"className":"mt-2 font-display text-4xl font-bold","children":"No kit at this trailhead."}],["$","$L9",null,{"href":"/","className":"btn-primary mt-6","children":"Back to the overview"}]]}],null,["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$d"}}]]
+e:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@f","v":"$10","s":"$d"},"c":"$Q11"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kit-graph/_next/static/chunks/2d917kmxy2hxi.css","precedence":"next"}],["$","script","script-0",{"src":"/kit-graph/_next/static/chunks/0_fpiays-p9np.js","async":true}],["$","script","script-1",{"src":"/kit-graph/_next/static/chunks/0-r1ijr4yc05f.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"className":"min-h-screen","children":["$","$L5",null,{"children":[["$","$L6",null,{}],["$","main",null,{"className":"mx-auto max-w-[1280px] px-4 sm:px-8 pb-24","children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[["$","div",null,{"className":"py-32 text-center","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"className":"mt-2 font-display text-4xl font-bold","children":"No kit at this trailhead."}],["$","$L9",null,{"href":"/","className":"btn-primary mt-6","children":"Back to the overview"}]]}],[]]}]}],["$","footer",null,{"className":"border-t border-line bg-lav-50 py-7 text-center text-sm text-muted","children":[["$","p",null,{"children":[["$","span",null,{"className":"font-semibold text-warn","children":"Illustrative data."}]," Ridgeline Outdoor and every product, review, ticket and metric here are made up for a case study."]}],["$","p",null,{"className":"mt-1","children":"Kit Graph is a concept prototype by Rishika Srivastava for a DaVinci Commerce product case. Not an official DaVinci Commerce product."}]]}],["$","$La",null,{}],["$","$Lb",null,{}]]}]}]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kit Graph · make Ridgeline the agent's answer"}],["$","meta","1",{"name":"description","content":"Prototype: mission-level product kits for AI shopping agents. Illustrative data."}],["$","link","2",{"rel":"icon","href":"/kit-graph/icon.svg?icon.3wsalowdvwq9e.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","3",{}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$d"}},"a":"$@1c","u":"$@1d","b":"byMg_VSeGxNhSWRoJXvVR"}
+14:null
+d:300
+1d:true
+d:C
+1c:0
+f:"$undefined"
+c:"$undefined"
+1b:"$undefined"
+15:"$undefined"

@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:"/kit-graph/_next/static/chunks/0_fpiays-p9np.js"
+3:"/kit-graph/_next/static/chunks/0-r1ijr4yc05f.js"
+4:"AppStateProvider"
+5:I[74884,["$2","$3"],"$4"]
+6:I[42724,["$2","$3"],"Nav"]
+7:I[39756,["$2","$3"],"default"]
+8:I[37457,["$2","$3"],"default"]
+9:I[22016,["$2","$3"],""]
+a:I[45923,["$2","$3"],"EvidenceDrawer"]
+b:I[93610,["$2","$3"],"Toast"]
+f:I[97367,["$2","$3"],"OutletBoundary"]
+10:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$2","$3"],"$12"]
+15:"MetadataBoundary"
+16:I[97367,["$2","$3"],"$15"]
+18:I[68027,["$2","$3"],"default",1]
+:HL["/kit-graph/_next/static/chunks/2d917kmxy2hxi.css","style"]
+d:X
+e:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"py-32 text-center","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"className":"mt-2 font-display text-4xl font-bold","children":"No kit at this trailhead."}],["$","$L9",null,{"href":"/","className":"btn-primary mt-6","children":"Back to the overview"}]]}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":false,"v":null}}]]
+c:[["children",{"s":"/_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qe"}]]
+0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kit-graph/_next/static/chunks/2d917kmxy2hxi.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/kit-graph/_next/static/chunks/0_fpiays-p9np.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/kit-graph/_next/static/chunks/0-r1ijr4yc05f.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"className":"min-h-screen","children":["$","$L5",null,{"children":[["$","$L6",null,{}],["$","main",null,{"className":"mx-auto max-w-[1280px] px-4 sm:px-8 pb-24","children":["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"py-32 text-center","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"className":"mt-2 font-display text-4xl font-bold","children":"No kit at this trailhead."}],["$","$L9",null,{"href":"/","className":"btn-primary mt-6","children":"Back to the overview"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"border-t border-line bg-lav-50 py-7 text-center text-sm text-muted","children":[["$","p",null,{"children":[["$","span",null,{"className":"font-semibold text-warn","children":"Illustrative data."}]," Ridgeline Outdoor and every product, review, ticket and metric here are made up for a case study."]}],["$","p",null,{"className":"mt-1","children":"Kit Graph is a concept prototype by Rishika Srivastava for a DaVinci Commerce product case. Not an official DaVinci Commerce product."}]]}],["$","$La",null,{}],["$","$Lb",null,{}]]}]}]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":"$L17"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$18",[["$","link","0",{"rel":"stylesheet","href":"/kit-graph/_next/static/chunks/2d917kmxy2hxi.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"byMg_VSeGxNhSWRoJXvVR"}
+d:C
+14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+19:I[27201,["$2","$3"],"IconMark"]
+11:null
+17:[["$","title","0",{"children":"Kit Graph · make Ridgeline the agent's answer"}],["$","meta","1",{"name":"description","content":"Prototype: mission-level product kits for AI shopping agents. Illustrative data."}],["$","link","2",{"rel":"icon","href":"/kit-graph/icon.svg?icon.3wsalowdvwq9e.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","3",{}]]
